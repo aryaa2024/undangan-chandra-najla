@@ -11,7 +11,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Great+Vibes&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-<script src="qrious.min.js"></script>
 
 <style>
 /* ============================
@@ -715,18 +714,43 @@ section, .sek { padding: var(--secpad) var(--pad); }
   margin-bottom: 1.8rem; line-height: 1.8;
 }
 
-/* QR */
-.kado-qr-wrap {
-  display:inline-flex; flex-direction:column; align-items:center;
-  background:#ffffff; border:3px solid var(--emas);
-  border-radius:4px; padding:1rem 1rem 0.6rem;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  margin-bottom:1.5rem;
+/* QR - dihapus, diganti panel animasi */
+
+/* Tombol Lihat Rekening */
+.btn-lihat-rek {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2.2rem;
+  background: linear-gradient(135deg, var(--hijau-md), var(--hijau));
+  color: #ffffff; border: none; border-radius: 50px;
+  font-size: var(--r-sm); font-family: var(--font-body); font-weight: 700;
+  letter-spacing: 0.08em; cursor: pointer;
+  box-shadow: 0 6px 24px rgba(27,94,32,0.35);
+  transition: all 0.35s cubic-bezier(.34,1.56,.64,1);
+  margin-bottom: 1.5rem;
+  position: relative; overflow: hidden;
 }
-.kado-qr-wrap canvas { display:block; border-radius:2px; }
-.kado-qr-label {
-  font-size:0.65rem; letter-spacing:0.35em; text-transform:uppercase;
-  color: var(--emas); margin-top:0.5rem; font-weight:700;
+.btn-lihat-rek::after {
+  content: ''; position: absolute; inset: 0;
+  background: rgba(255,255,255,0); transition: background 0.3s;
+}
+.btn-lihat-rek:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 10px 30px rgba(27,94,32,0.4); }
+.btn-lihat-rek:hover::after { background: rgba(255,255,255,0.08); }
+.btn-lihat-rek.aktif { background: linear-gradient(135deg, var(--emas), #b8760a); }
+
+/* Panel Rekening - animasi slide down */
+.kado-rek-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s cubic-bezier(0.4,0,0.2,1), opacity 0.4s ease, transform 0.5s ease;
+  opacity: 0;
+  transform: translateY(-10px);
+  width: 100%;
+}
+.kado-rek-panel.buka {
+  max-height: 400px;
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* Info rekening */
@@ -994,7 +1018,7 @@ section, .sek { padding: var(--secpad) var(--pad); }
           <div class="foto-frame">
             <img src="chandra-solo.jpg"
                  onerror="this.src='https://digitainvite.id/wp-content/uploads/2026/09/uw20260918325_bd781a647f8ef2d5c15d6774b9dbb10f-eWZhY0-scaled.webp'"
-                 style="object-position:center 20%"
+                 style="object-position:center top; object-fit:contain; background:#f5f0e8;"
                  alt="Chandra">
           </div>
         </div>
@@ -1177,19 +1201,26 @@ section, .sek { padding: var(--secpad) var(--pad); }
         Doa dan kehadiran Anda adalah hadiah terindah bagi kami.<br>
         Namun bila berkenan, Anda dapat mengirimkan kado melalui transfer berikut:
       </div>
-      <div class="kado-qr-wrap">
-        <canvas id="kado-qr"></canvas>
-        <div class="kado-qr-label">&#10022; Scan QR &middot; Transfer &#10022;</div>
-      </div>
-      <div class="kado-rek-box">
-        <div class="kado-bank-row">
-          <div class="kado-bank-logo">&#127968;</div>
-          <div class="kado-bank-nama">BRI &mdash; Bank Rakyat Indonesia</div>
+
+      <!-- Tombol buka rekening dengan animasi -->
+      <button class="btn-lihat-rek" id="btn-lihat-rek" onclick="toggleRek()">
+        <span id="lihat-rek-icon">&#128181;</span>
+        <span id="lihat-rek-teks">&nbsp; Lihat Nomor Rekening</span>
+      </button>
+
+      <!-- Panel rekening — slide-down saat diklik -->
+      <div class="kado-rek-panel" id="kado-rek-panel">
+        <div class="kado-rek-box">
+          <div class="kado-bank-row">
+            <div class="kado-bank-logo">&#127968;</div>
+            <div class="kado-bank-nama">BRI &mdash; Bank Rakyat Indonesia</div>
+          </div>
+          <span class="kado-norek">1272 0100 5579 507</span>
+          <div class="kado-an">a.n. <strong>Abdul Rohman</strong></div>
+          <button class="btn-rek" id="btn-rek" onclick="salinRek()">&#128203; &nbsp;Salin Nomor Rekening</button>
         </div>
-        <span class="kado-norek">1272 0100 5579 507</span>
-        <div class="kado-an">a.n. <strong>Abdul Rohman</strong></div>
-        <button class="btn-rek" id="btn-rek" onclick="salinRek()">&#128203; &nbsp;Salin Nomor Rekening</button>
       </div>
+
       <div class="kado-catatan">
         "Terima kasih atas doa dan kasih sayang yang telah diberikan.<br>
         Semoga Allah membalas kebaikan Bapak/Ibu/Saudara/i dengan berlipat ganda."
@@ -1329,23 +1360,29 @@ function animasiHero() {
 }
 
 /* ============================
-   QR CODE
+   TOGGLE REKENING
    ============================ */
-(function(){
-  if (typeof QRious === 'undefined') return;
-  try {
-    var size = Math.min(Math.round(window.innerWidth * 0.42), 200);
-    if (size < 160) size = 160;
-    new QRious({
-      element: document.getElementById('kado-qr'),
-      value: 'Bank BRI\nNo. Rekening: 127201005579507\nAtas Nama: Abdul Rohman\nKado Pernikahan Chandra & Najla',
-      size: size,
-      background: '#ffffff',
-      foreground: '#111111',
-      level: 'H'
-    });
-  } catch(e) {}
-})();
+var rekTerbuka = false;
+function toggleRek() {
+  rekTerbuka = !rekTerbuka;
+  var panel = document.getElementById('kado-rek-panel');
+  var btn   = document.getElementById('btn-lihat-rek');
+  var icon  = document.getElementById('lihat-rek-icon');
+  var teks  = document.getElementById('lihat-rek-teks');
+  if (rekTerbuka) {
+    panel.classList.add('buka');
+    btn.classList.add('aktif');
+    icon.innerHTML = '&#10006;';
+    teks.innerHTML = '&nbsp; Tutup Rekening';
+    // scroll halus ke panel
+    setTimeout(function(){ panel.scrollIntoView({ behavior:'smooth', block:'nearest' }); }, 100);
+  } else {
+    panel.classList.remove('buka');
+    btn.classList.remove('aktif');
+    icon.innerHTML = '&#128181;';
+    teks.innerHTML = '&nbsp; Lihat Nomor Rekening';
+  }
+}
 
 /* ============================
    COUNTDOWN
