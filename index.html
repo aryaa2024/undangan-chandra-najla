@@ -9,7 +9,7 @@
 <title>Resepsi Ngunduh Mantu — Chandra &amp; Najla</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&family=Noto+Serif+Javanese&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    ROOT & RESET
@@ -470,8 +470,8 @@ img { max-width: 100%; display: block; }
 }
 .gr-box { max-width: min(680px, 100%); margin: 0 auto; text-align: center; }
 .gr-basmallah {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  font-family: 'Amiri', 'Traditional Arabic', Arial, serif;
+  font-size: clamp(1.3rem, 4vw, 2rem);
   color: var(--gold-dk); margin-bottom: 0.8rem; font-weight: 400;
 }
 .gr-salam {
@@ -1243,6 +1243,177 @@ body { font-size: 16px !important; line-height: 1.9 !important; }
 .kado-atasnama { font-size: clamp(1rem, 2.5vw, 1.2rem) !important; }
 .w-mg { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; }
 .w-nm { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; }
+
+/* =============================================
+   MEGA FIX: CERAH + HITAM + FOTO RAPI + BESAR
+   ============================================= */
+
+/* BODY terang */
+body { background: #ffffff !important; color: #111111 !important; font-size: 16px !important; }
+
+/* SEMUA TEKS HITAM */
+* { color: #111111; }
+
+/* Background sections — semua terang */
+#greeting  { background: #fff8f0 !important; }
+#quote     { background: #f0fdf4 !important; }
+#couple    { background: #ffffff !important; }
+#history   { background: #fff8f0 !important; }
+#countdown { background: #fffdf8 !important; border-top: 3px solid #d4820a !important; }
+#event     { background: #f0fdf4 !important; }
+#gallery   { background: #fff8f0 !important; }
+#wishes    { background: #f0fdf4 !important; }
+#closing   { background: #fff8f0 !important; }
+#kado      { background: #fffdf8 !important; }
+#cover     { background: linear-gradient(160deg, #ffffff, #fff8f0) !important; }
+
+/* TEKS HITAM PAKSA semua elemen */
+.sec-ttl, .sec-lbl, .cvr-name, .cvr-guest, .cvr-to, .cvr-date, .cvr-event,
+.gr-salam, .gr-txt, .q-txt, .q-src,
+.cp-name, .cp-full, .cp-par, .cp-role, .cp-par strong,
+.hist-ttl, .hist-detail, .hist-detail strong,
+.ev-name, .ev-type, .ev-row-val, .ev-row-lbl,
+.cd-num, .cd-lbl, .cd-label,
+.cl-names, .cl-msg, .cl-family, .cl-family strong, .cl-tag,
+.w-nm, .w-mg, .w-st, .w-item,
+.kado-title, .kado-sub, .kado-norek, .kado-atasnama, .kado-note,
+.kado-bank-name, .btn-open, .gal-quote {
+  color: #111111 !important;
+}
+
+/* Warna aksen hijau untuk label */
+.sec-lbl, .cp-role, .ev-type, .ev-row-lbl, .hist-tag, .w-nm, .w-st { color: #2e7d32 !important; }
+.gr-basmallah, .cvr-event, .cvr-to, .cd-label { color: #a85f00 !important; }
+
+/* UKURAN FONT BESAR */
+body            { font-size: 16px !important; line-height: 1.95 !important; }
+.sec-ttl        { font-size: clamp(1.9rem, 5vw, 2.8rem) !important; font-weight: 500 !important; }
+.cvr-name       { font-size: clamp(3.2rem, 10vw, 5.5rem) !important; }
+.cvr-guest      { font-size: clamp(1.2rem, 3.5vw, 1.5rem) !important; font-style: normal !important; font-weight: 600 !important; }
+.cvr-date       { font-size: clamp(0.9rem, 2.5vw, 1.1rem) !important; }
+.cvr-event      { font-size: clamp(0.85rem, 2.3vw, 1rem) !important; letter-spacing: 0.3em !important; }
+.btn-open       { font-size: clamp(0.9rem, 2.5vw, 1.1rem) !important; padding: 1rem 2.5rem !important; }
+.gr-basmallah   { font-family: 'Amiri', serif !important; font-size: clamp(1.4rem, 4vw, 2rem) !important; font-weight: 700 !important; direction: rtl !important; }
+.gr-salam       { font-size: clamp(1.1rem, 3vw, 1.4rem) !important; font-weight: 700 !important; color: #111111 !important; }
+.gr-txt         { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; color: #111111 !important; }
+.q-txt          { font-size: clamp(1.05rem, 3vw, 1.35rem) !important; color: #111111 !important; }
+.cp-name        { font-size: clamp(2.2rem, 6vw, 3rem) !important; color: #111111 !important; }
+.cp-full        { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; color: #a85f00 !important; font-style: normal !important; }
+.cp-par         { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; color: #111111 !important; line-height: 2 !important; }
+.hist-ttl       { font-size: clamp(1.3rem, 3.5vw, 1.7rem) !important; color: #111111 !important; }
+.hist-detail    { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; color: #111111 !important; font-style: normal !important; }
+.ev-name        { font-size: clamp(1.6rem, 4.5vw, 2.2rem) !important; color: #111111 !important; font-style: normal !important; }
+.ev-row-val     { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; color: #111111 !important; font-style: normal !important; }
+.ev-row-lbl     { font-size: clamp(0.78rem, 2vw, 0.9rem) !important; }
+.cd-num         { font-size: clamp(2.5rem, 7vw, 3.8rem) !important; color: #111111 !important; font-weight: 600 !important; }
+.cd-lbl         { font-size: clamp(0.7rem, 2vw, 0.85rem) !important; color: #555 !important; }
+.cd-label       { font-size: clamp(0.9rem, 2.5vw, 1.1rem) !important; }
+.cl-names       { font-size: clamp(3rem, 9vw, 5rem) !important; color: #111111 !important; }
+.cl-msg         { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; color: #111111 !important; font-style: normal !important; }
+.cl-family      { font-size: clamp(1rem, 2.5vw, 1.15rem) !important; color: #111111 !important; font-style: normal !important; }
+.cl-family strong { font-size: inherit !important; color: #111111 !important; }
+.w-nm           { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; }
+.w-mg           { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; color: #111111 !important; font-style: normal !important; }
+.gal-quote      { font-size: clamp(1rem, 2.5vw, 1.15rem) !important; color: #111111 !important; font-style: normal !important; }
+.kado-title     { font-size: clamp(1.6rem, 4.5vw, 2.2rem) !important; }
+.kado-norek     { font-size: clamp(1.5rem, 4.5vw, 2.2rem) !important; letter-spacing: 0.12em !important; }
+.kado-atasnama  { font-size: clamp(1.05rem, 2.8vw, 1.3rem) !important; }
+.kado-atasnama strong { font-size: inherit !important; color: #111111 !important; }
+.kado-sub       { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; color: #333 !important; }
+.kado-note      { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; color: #333 !important; font-style: normal !important; }
+.kado-bank-name { font-size: clamp(0.85rem, 2.2vw, 1rem) !important; letter-spacing: 0.15em !important; }
+
+/* FOTO LAYOUT RAPI - couple cards stack vertical di mobile */
+.couple-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 2rem !important;
+}
+@media (min-width: 700px) {
+  .couple-grid {
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+  }
+}
+.couple-card {
+  width: 100% !important;
+  max-width: 320px !important;
+  background: #ffffff !important;
+  border: 2px solid rgba(212,130,10,0.4) !important;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.08) !important;
+}
+.photo-wrap {
+  width: clamp(160px, 40vw, 200px) !important;
+  height: clamp(200px, 50vw, 260px) !important;
+}
+.photo-frame img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+/* COUNTDOWN unit terang */
+.cd-unit {
+  background: #ffffff !important;
+  border: 2px solid rgba(212,130,10,0.4) !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08) !important;
+  min-width: 70px !important;
+  padding: 1rem !important;
+}
+
+/* EVENT card terang */
+.ev-card {
+  background: #ffffff !important;
+  border: 2px solid rgba(46,125,50,0.3) !important;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08) !important;
+}
+.ev-row {
+  background: #f8fff8 !important;
+  border: 1px solid rgba(46,125,50,0.15) !important;
+  padding: 0.9rem 1rem !important;
+}
+
+/* HISTORY box terang */
+.hist-info {
+  background: #ffffff !important;
+  border-left: 4px solid #2e7d32 !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07) !important;
+}
+
+/* GALLERY ringan */
+.gi { border-radius: 4px !important; overflow: hidden !important; border: 2px solid rgba(212,130,10,0.2) !important; }
+
+/* WISHES form terang */
+.wi, .ws, .wt { background: #ffffff !important; color: #111111 !important; border: 1.5px solid rgba(46,125,50,0.35) !important; font-size: 1rem !important; }
+.wi::placeholder, .wt::placeholder { color: #888 !important; }
+.w-item { background: #ffffff !important; border: 1.5px solid rgba(212,130,10,0.25) !important; }
+
+/* KADO card terang */
+.kado-card {
+  background: #ffffff !important;
+  border: 2px solid #d4820a !important;
+  box-shadow: 0 8px 40px rgba(212,130,10,0.12) !important;
+}
+.kado-rekening-box {
+  background: #fffbf3 !important;
+  border: 2px solid rgba(212,130,10,0.4) !important;
+}
+
+/* BUTTON styles */
+.btn-send, .btn-maps, .btn-copy, .btn-copy-rek { font-size: clamp(0.85rem, 2.2vw, 1rem) !important; padding: 0.85rem 1.8rem !important; }
+.btn-copy-rek { background: #2e7d32 !important; color: #fff !important; }
+.btn-maps { background: transparent !important; border: 2px solid #2e7d32 !important; color: #2e7d32 !important; }
+
+/* CLOSING section terang */
+#closing::before { background: linear-gradient(90deg, transparent, #d4820a, transparent) !important; }
+
+/* NAV PROGRESS cerah */
+#prog { background: linear-gradient(90deg, #2e7d32, #d4820a, #2e7d32) !important; }
+
+/* MUSIC BUTTON */
+#mb { background: rgba(255,255,255,0.95) !important; border: 1.5px solid rgba(212,130,10,0.5) !important; color: #a85f00 !important; }
 </style>
 </head>
 <script src="qrious.min.js"></script>
@@ -1339,7 +1510,7 @@ body { font-size: 16px !important; line-height: 1.9 !important; }
           <div class="jawa-dmnd-sm"></div>
         </div>
       </div>
-      <div class="gr-basmallah">Ø¨ÙØ³Ù’Ù…Ù Ø§Ù„Ù„ÙŽÙ‘Ù‡Ù Ø§Ù„Ø±ÙŽÙ‘Ø­Ù’Ù…ÙŽÙ†Ù Ø§Ù„Ø±ÙŽÙ‘Ø­ÙÙŠÙ…Ù</div>
+      <div class="gr-basmallah">&#x628;&#x650;&#x633;&#x652;&#x645;&#x650; &#x627;&#x644;&#x644;&#x670;&#x647;&#x650; &#x627;&#x644;&#x631;&#x64E;&#x651;&#x62D;&#x652;&#x645;&#x650;&#x670;&#x646;&#x650; &#x627;&#x644;&#x631;&#x64E;&#x651;&#x62D;&#x650;&#x64A;&#x652;&#x645;&#x650;</div>
       <div class="gr-salam">Assalamu'alaikum Warahmatullahi Wabarakatuh</div>
       <div class="gr-txt">
         Dengan memohon rahmat dan ridho Allah Subhanahu Wa Ta'ala,
