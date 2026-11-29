@@ -1,12 +1,12 @@
-﻿<!DOCTYPE html>
+﻿﻿<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#f7f2ea">
-<meta property="og:title" content="Resepsi Ngunduh Mantu â€” Chandra & Najla">
+<meta name="theme-color" content="#fff8f0">
+<meta property="og:title" content="Resepsi Ngunduh Mantu — Chandra & Najla">
 <meta property="og:image" content="https://digitainvite.id/wp-content/uploads/2026/09/uw20260918325_2128eea8ddd1830d2e0f205b8d9d68f5-ydO8yD-scaled.webp">
-<title>Resepsi Ngunduh Mantu â€” Chandra &amp; Najla</title>
+<title>Resepsi Ngunduh Mantu — Chandra &amp; Najla</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@200;300;400;500&family=Noto+Serif+Javanese&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
@@ -15,9 +15,8 @@
    ROOT & RESET
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
 :root {
-  /* Sundanese Wedding Palette â€” Terang & Segar */
+  /* Sundanese Wedding Palette ”” Terang & Segar */
   --cream:      #fff8f0;
   --ivory:      #fffdf8;
   --ivory2:     #fff5e8;
@@ -40,7 +39,6 @@
   --card:       rgba(255,255,255,0.95);
   --card-h:     rgba(255,255,255,1);
   --white:      #ffffff;
-
   --sz-xs:   clamp(0.56rem, 1.5vw, 0.65rem);
   --sz-sm:   clamp(0.78rem, 2vw, 0.88rem);
   --sz-md:   clamp(1rem, 2.5vw, 1.15rem);
@@ -48,14 +46,11 @@
   --sz-xl:   clamp(2rem, 5vw, 2.8rem);
   --sz-2xl:  clamp(2.8rem, 7vw, 4.5rem);
   --sz-script: clamp(3rem, 10vw, 6rem);
-
   --gap: clamp(1rem, 3vw, 2rem);
   --pad: clamp(1.2rem, 5vw, 2.5rem);
   --section-py: clamp(4rem, 8vw, 6rem);
 }
-
 html { scroll-behavior: smooth; }
-
 body {
   background: var(--ivory);
   color: var(--text-main);
@@ -65,13 +60,10 @@ body {
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
 }
-
 img { max-width: 100%; display: block; }
-
 ::-webkit-scrollbar { width: 3px; }
 ::-webkit-scrollbar-track { background: var(--cream); }
 ::-webkit-scrollbar-thumb { background: var(--gold-dk); border-radius: 2px; }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    JAVANESE ORNAMENTAL PATTERNS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -90,7 +82,6 @@ img { max-width: 100%; display: block; }
       transparent 1px, transparent 20px
     );
 }
-
 /* Kawung pattern overlay */
 .kawung-bg {
   background-color: var(--cream-dk);
@@ -107,7 +98,6 @@ img { max-width: 100%; display: block; }
   );
   background-size: 40px 40px;
 }
-
 /* Truntum / floral repeat */
 .truntum-bg {
   background-color: var(--ivory2);
@@ -119,8 +109,7 @@ img { max-width: 100%; display: block; }
       rgba(184,144,10,0.04) 18px, rgba(184,144,10,0.04) 19px
     );
 }
-
-/* Top ornamental border â€” ukiran style */
+/* Top ornamental border ”” ukiran style */
 .jawa-border-top {
   position: relative;
 }
@@ -138,7 +127,6 @@ img { max-width: 100%; display: block; }
     transparent 100%
   );
 }
-
 /* Bottom ornamental border */
 .jawa-border-bot {
   position: relative;
@@ -157,7 +145,6 @@ img { max-width: 100%; display: block; }
     transparent 100%
   );
 }
-
 /* Parang diagonal stripe accent */
 .parang-accent {
   position: relative; overflow: hidden;
@@ -173,7 +160,6 @@ img { max-width: 100%; display: block; }
     rgba(184,144,10,0.035) 30px
   );
 }
-
 /* Javanese gold divider line with center diamond */
 .jawa-div {
   display: flex; align-items: center; justify-content: center;
@@ -189,14 +175,12 @@ img { max-width: 100%; display: block; }
 }
 .jawa-dmnd { width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); }
 .jawa-dmnd-sm { width: 4px; height: 4px; background: var(--maroon); transform: rotate(45deg); }
-
 /* Javanese script / motif label */
 .jawa-label {
   font-size: 0.6rem; letter-spacing: 0.5em; text-transform: uppercase;
   color: var(--maroon); text-align: center; margin-bottom: 0.3rem;
   font-weight: 500;
 }
-
 /* Ukiran corner decorations */
 .ukiran-corner {
   position: absolute;
@@ -208,8 +192,6 @@ img { max-width: 100%; display: block; }
 .ukiran-corner.tr { top: 6px; right: 6px; transform: scaleX(-1); }
 .ukiran-corner.bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
 .ukiran-corner.br { bottom: 6px; right: 6px; transform: scale(-1); }
-
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    PROGRESS BAR
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -220,7 +202,6 @@ img { max-width: 100%; display: block; }
   z-index: 600;
   transition: width 0.08s linear;
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    CANVAS (PARTICLES)
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -228,7 +209,6 @@ img { max-width: 100%; display: block; }
   position: fixed; inset: 0;
   z-index: 1; pointer-events: none;
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    PETALS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -246,9 +226,8 @@ img { max-width: 100%; display: block; }
   85%  { opacity: 0.4; }
   100% { transform: translateY(110vh) rotate(720deg) translateX(60px); opacity: 0; }
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   COVER â€” Light theme
+   COVER ”” Light theme
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #cover {
   position: fixed; inset: 0; z-index: 999;
@@ -258,7 +237,6 @@ img { max-width: 100%; display: block; }
   transition: opacity 0.9s ease, transform 1s cubic-bezier(.76,0,.24,1);
 }
 #cover.exit { opacity: 0; transform: scale(1.07); pointer-events: none; }
-
 /* Soft warm gradient bg */
 #cover::before {
   content: '';
@@ -273,7 +251,6 @@ img { max-width: 100%; display: block; }
   from { opacity: 0.6; }
   to   { opacity: 1.0; }
 }
-
 /* Decorative botanical corners SVG-like lines */
 .cvr-frame {
   position: absolute;
@@ -285,7 +262,6 @@ img { max-width: 100%; display: block; }
   from { opacity: 0; inset: clamp(28px, 6vw, 56px); }
   to   { opacity: 1; inset: clamp(14px, 3vw, 28px); }
 }
-
 .cco {
   position: absolute;
   width: clamp(14px, 2.5vw, 22px); height: clamp(14px, 2.5vw, 22px);
@@ -295,24 +271,20 @@ img { max-width: 100%; display: block; }
 .cco.tr { top: clamp(8px,1.5vw,16px);  right: clamp(8px,1.5vw,16px); border-width: 2px 2px 0 0; }
 .cco.bl { bottom: clamp(8px,1.5vw,16px); left: clamp(8px,1.5vw,16px);  border-width: 0 0 2px 2px; }
 .cco.br { bottom: clamp(8px,1.5vw,16px); right: clamp(8px,1.5vw,16px); border-width: 0 2px 2px 0; }
-
 .cvr-body {
   position: relative; z-index: 2;
   text-align: center;
   padding: clamp(1.5rem, 5vw, 3rem) clamp(1.5rem, 6vw, 4rem);
   animation: fadeUp 1.2s ease 0.5s both;
 }
-
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(28px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-
 .cvr-to    { font-size: var(--sz-xs); letter-spacing: 0.5em; text-transform: uppercase; color: var(--gold-dk); margin-bottom: 0.4rem; }
 .cvr-guest { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: var(--sz-md); color: var(--warm-brown); margin-bottom: clamp(1.2rem,3vw,2rem); }
 .cvr-rule  { width: clamp(40px,8vw,70px); height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); margin: 0 auto clamp(1.2rem,3vw,2rem); }
 .cvr-event { font-size: var(--sz-xs); letter-spacing: 0.5em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.5rem; }
-
 .cvr-name {
   font-family: 'Great Vibes', cursive;
   font-size: clamp(2.8rem, 9vw, 5rem);
@@ -321,7 +293,6 @@ img { max-width: 100%; display: block; }
   text-shadow: 0 2px 20px rgba(176,139,74,0.2);
 }
 .cvr-amp { color: var(--gold); display: block; }
-
 .cvr-orn {
   display: flex; align-items: center; justify-content: center;
   gap: 0.8rem; margin: clamp(1rem,2.5vw,1.8rem) 0;
@@ -330,9 +301,7 @@ img { max-width: 100%; display: block; }
   content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--border);
 }
 .dmnd { width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); flex-shrink: 0; }
-
 .cvr-date { font-size: var(--sz-xs); letter-spacing: 0.3em; color: var(--text-muted); margin-bottom: clamp(1.2rem,3vw,2rem); }
-
 .btn-open {
   display: inline-block;
   padding: clamp(0.7rem,2vw,0.95rem) clamp(1.5rem,4vw,2.5rem);
@@ -351,12 +320,10 @@ img { max-width: 100%; display: block; }
 }
 .btn-open:hover { color: var(--white); }
 .btn-open:hover::before { transform: scaleX(1); }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    MAIN
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #main { position: relative; z-index: 2; }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    HERO
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -368,7 +335,6 @@ img { max-width: 100%; display: block; }
   padding-bottom: clamp(3rem, 8vh, 6rem);
   overflow: hidden;
 }
-
 .hero-bg {
   position: absolute; inset: 0;
   background-image: url('https://digitainvite.id/wp-content/uploads/2026/09/uw20260918325_2128eea8ddd1830d2e0f205b8d9d68f5-ydO8yD-scaled.webp');
@@ -387,9 +353,7 @@ img { max-width: 100%; display: block; }
     rgba(247,242,234,0.97) 100%
   );
 }
-
 .hero-top { position: absolute; top: 0; left: 0; right: 0; height: 100px; background: linear-gradient(to bottom, rgba(247,242,234,0.5), transparent); z-index: 2; }
-
 .hero-body {
   position: relative; z-index: 3;
   text-align: center;
@@ -417,7 +381,6 @@ img { max-width: 100%; display: block; }
   animation: charIn 0.5s ease forwards;
 }
 .hero-gold { color: var(--gold); display: block; }
-
 .scroll-cue {
   margin-top: clamp(1.5rem, 4vh, 2.5rem);
   display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -436,7 +399,6 @@ img { max-width: 100%; display: block; }
 @keyframes charIn {
   to { opacity: 1; transform: translateY(0); }
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SECTION SHARED
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -447,7 +409,6 @@ img { max-width: 100%; display: block; }
 }
 .sec.full  { max-width: 100%; }
 .sec.mid   { max-width: min(700px, 100%); }
-
 .sec-lbl {
   font-size: var(--sz-xs); letter-spacing: 0.5em;
   text-transform: uppercase; color: var(--sage);
@@ -465,7 +426,6 @@ img { max-width: 100%; display: block; }
 }
 .sec-orn::before { content: ''; width: clamp(30px,5vw,65px); height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
 .sec-orn::after  { content: ''; width: clamp(30px,5vw,65px); height: 1px; background: linear-gradient(90deg, var(--gold), transparent); }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SCROLL REVEAL
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -479,7 +439,6 @@ img { max-width: 100%; display: block; }
 .d3 { transition-delay: 0.3s; }
 .d4 { transition-delay: 0.4s; }
 .d5 { transition-delay: 0.5s; }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    GOLD SHIMMER UTILITY
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -492,9 +451,8 @@ img { max-width: 100%; display: block; }
   animation: shimmer 4s linear infinite;
 }
 @keyframes shimmer { to { background-position: 200% center; } }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   OPENING â€” Bismillah/Greeting box
+   OPENING ”” Bismillah/Greeting box
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #greeting {
   background: var(--ivory2);
@@ -527,7 +485,6 @@ img { max-width: 100%; display: block; }
   font-size: clamp(1rem, 2.5vw, 1.15rem);
   color: var(--text-muted); line-height: 2;
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    QUOTE
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -548,7 +505,6 @@ img { max-width: 100%; display: block; }
 .q-txt::before { content: '\201C'; font-size: 2em; color: var(--sage-lt); line-height: 0; vertical-align: -0.4em; margin-right: 0.1em; }
 .q-txt::after  { content: '\201D'; font-size: 2em; color: var(--sage-lt); line-height: 0; vertical-align: -0.4em; margin-left: 0.1em; }
 .q-src { font-size: var(--sz-xs); letter-spacing: 0.35em; text-transform: uppercase; color: var(--sage); }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    COUPLE SECTION
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -564,7 +520,6 @@ img { max-width: 100%; display: block; }
 @media (max-width: 768px) {
   .couple-grid { grid-template-columns: 1fr; }
 }
-
 .couple-card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -588,7 +543,6 @@ img { max-width: 100%; display: block; }
 }
 .couple-card::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
 .couple-card::after  { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
-
 /* Badge utama (Pihak Pengundang) */
 .card-badge {
   display: inline-block;
@@ -596,9 +550,8 @@ img { max-width: 100%; display: block; }
   color: var(--white); background: var(--sage);
   padding: 0.25rem 0.75rem; margin-bottom: 1rem;
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   PHOTO FRAME â€” Mewah Portrait Style (no spinning ring)
+   PHOTO FRAME ”” Mewah Portrait Style (no spinning ring)
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .photo-wrap {
   width: clamp(140px, 26vw, 175px);
@@ -606,7 +559,7 @@ img { max-width: 100%; display: block; }
   margin: 0 auto clamp(1.4rem,3vw,2rem);
   position: relative;
 }
-/* Outer gold glow shadow â€” no spinning */
+/* Outer gold glow shadow ”” no spinning */
 .photo-wrap::before {
   content: '';
   position: absolute; inset: -5px;
@@ -643,14 +596,12 @@ img { max-width: 100%; display: block; }
   transition: transform 0.7s ease;
 }
 .couple-card:hover .photo-frame img { transform: scale(1.05); }
-
 /* Corner accents on photo frame */
 .photo-wrap .pc { position: absolute; z-index: 5; width: 16px; height: 16px; border-color: var(--gold-lt); border-style: solid; }
 .photo-wrap .pc.tl { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
 .photo-wrap .pc.tr { top: -1px; right: -1px; border-width: 2px 2px 0 0; }
 .photo-wrap .pc.bl { bottom: -1px; left: -1px; border-width: 0 0 2px 2px; }
 .photo-wrap .pc.br { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
-
 .cp-role { font-size: var(--sz-xs); letter-spacing: 0.45em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.4rem; }
 .cp-name {
   font-family: 'Great Vibes', cursive;
@@ -664,7 +615,6 @@ img { max-width: 100%; display: block; }
 }
 .cp-par { font-size: clamp(0.68rem, 1.8vw, 0.75rem); color: var(--text-muted); line-height: 2; }
 .cp-par strong { color: var(--warm-brown); font-weight: 500; }
-
 .couple-amp {
   text-align: center;
   font-family: 'Great Vibes', cursive;
@@ -679,9 +629,8 @@ img { max-width: 100%; display: block; }
   0%,100% { text-shadow: 0 0 30px rgba(176,139,74,0.15); }
   50%      { text-shadow: 0 0 60px rgba(176,139,74,0.4); }
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   HISTORY TIMELINE â€” Akad & Resepsi Sebelumnya
+   HISTORY TIMELINE ”” Akad & Resepsi Sebelumnya
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #history {
   background: var(--cream-dk);
@@ -690,9 +639,7 @@ img { max-width: 100%; display: block; }
 }
 #history::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
 #history::after  { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
-
 .hist-box { max-width: min(640px, 100%); margin: 0 auto; }
-
 .hist-info {
   background: var(--card);
   border: 1px solid var(--border);
@@ -722,7 +669,6 @@ img { max-width: 100%; display: block; }
   color: var(--sage); border: 1px solid rgba(122,158,126,0.4);
   padding: 0.3rem 0.9rem; margin: 1rem auto 0; display: block; width: fit-content;
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    COUNTDOWN
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -752,7 +698,6 @@ img { max-width: 100%; display: block; }
 }
 .cd-unit::before { top: -1px; left: -1px; border-width: 1.5px 0 0 1.5px; }
 .cd-unit::after  { bottom: -1px; right: -1px; border-width: 0 1.5px 1.5px 0; }
-
 .cd-num {
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(2rem,6vw,3.2rem);
@@ -760,13 +705,11 @@ img { max-width: 100%; display: block; }
   display: block;
 }
 .cd-lbl { font-size: 0.5rem; letter-spacing: 0.4em; text-transform: uppercase; color: var(--text-muted); }
-
 .cd-done {
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(1.2rem,3vw,1.5rem);
   font-style: italic; color: var(--sage);
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    EVENT
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -777,9 +720,7 @@ img { max-width: 100%; display: block; }
 }
 #event::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
 #event::after  { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
-
 .ev-box { max-width: min(580px, 100%); margin: 0 auto; }
-
 .ev-card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -796,7 +737,6 @@ img { max-width: 100%; display: block; }
 }
 .ev-card::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
 .ev-card::after  { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
-
 .ev-icon { font-size: clamp(1.6rem,4vw,2.2rem); margin-bottom: 0.8rem; display: block; }
 .ev-type { font-size: var(--sz-xs); letter-spacing: 0.5em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.4rem; }
 .ev-name {
@@ -805,7 +745,6 @@ img { max-width: 100%; display: block; }
   font-style: italic; color: var(--warm-brown); margin-bottom: 1.5rem; font-weight: 500;
 }
 .ev-sep { width: 50px; height: 1px; background: linear-gradient(90deg,transparent,var(--gold),transparent); margin: 0 auto 1.5rem; }
-
 .ev-rows { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 1.5rem; }
 .ev-row {
   display: grid; grid-template-columns: auto 1fr;
@@ -817,7 +756,6 @@ img { max-width: 100%; display: block; }
 .ev-row-ico { font-size: clamp(0.9rem,2.5vw,1.1rem); }
 .ev-row-lbl { font-size: var(--sz-xs); letter-spacing: 0.3em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.2rem; }
 .ev-row-val { font-family: 'Cormorant Garamond', serif; font-size: clamp(0.95rem,2.5vw,1.1rem); font-style: italic; color: var(--text-muted); }
-
 /* Copy Address button */
 .btn-copy {
   display: inline-flex; align-items: center; gap: 0.5rem;
@@ -830,7 +768,6 @@ img { max-width: 100%; display: block; }
 }
 .btn-copy:hover { background: rgba(176,139,74,0.2); border-color: var(--gold); }
 .btn-copy.copied { color: var(--sage); border-color: var(--sage-lt); background: var(--sage-pale); }
-
 .btn-maps {
   display: inline-flex; align-items: center; gap: 0.4rem;
   padding: clamp(0.6rem,1.5vw,0.8rem) clamp(1.2rem,3vw,1.8rem);
@@ -841,9 +778,7 @@ img { max-width: 100%; display: block; }
   text-decoration: none; transition: all 0.4s;
 }
 .btn-maps:hover { background: var(--gold); color: var(--white); }
-
 .ev-btn-row { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; }
-
 /* Maps embed */
 .map-wrap {
   margin: 1.5rem 0 0;
@@ -855,7 +790,6 @@ img { max-width: 100%; display: block; }
   display: block; width: 100%; height: 220px; border: 0;
   filter: saturate(0.8);
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    GALLERY
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -868,14 +802,12 @@ img { max-width: 100%; display: block; }
   font-size: clamp(0.95rem,2.5vw,1.1rem);
   text-align: center; margin-bottom: clamp(1.5rem,4vw,2.5rem);
 }
-
 .gal-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: clamp(0.4rem, 1vw, 0.7rem);
 }
 @media (max-width: 480px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
-
 .gi {
   overflow: hidden; cursor: pointer; position: relative;
   border: 1px solid transparent; transition: border-color 0.4s;
@@ -899,7 +831,6 @@ img { max-width: 100%; display: block; }
   font-size: 1.3rem;
 }
 .gi:hover .gi-ov { opacity: 1; }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    LIGHTBOX
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -938,7 +869,6 @@ img { max-width: 100%; display: block; }
   position: absolute; bottom: clamp(0.8rem,2vw,1.5rem); left: 50%; transform: translateX(-50%);
   font-size: var(--sz-xs); letter-spacing: 0.3em; color: var(--gold-lt);
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    WISHES
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -948,11 +878,9 @@ img { max-width: 100%; display: block; }
   border-top: 1px solid var(--border);
 }
 .wish-wrap { max-width: min(680px, 100%); margin: 0 auto; }
-
 .wish-form { display: flex; flex-direction: column; gap: 0.85rem; margin-bottom: 2.5rem; }
 .wish-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
 @media (max-width: 440px) { .wish-2col { grid-template-columns: 1fr; } }
-
 .wi, .ws, .wt {
   background: var(--white);
   border: 1px solid var(--border);
@@ -965,7 +893,6 @@ img { max-width: 100%; display: block; }
 .wi:focus, .ws:focus, .wt:focus { border-color: var(--border-h); }
 .ws option { background: var(--white); color: var(--text-main); }
 .wt { min-height: 110px; resize: vertical; }
-
 .btn-send {
   align-self: flex-start;
   padding: clamp(0.7rem,2vw,0.95rem) clamp(1.5rem,4vw,2.2rem);
@@ -981,14 +908,12 @@ img { max-width: 100%; display: block; }
 }
 .btn-send:hover { color: var(--white); }
 .btn-send:hover::before { transform: scaleX(1); }
-
 .wish-list {
   display: flex; flex-direction: column; gap: 0.75rem;
   max-height: 380px; overflow-y: auto; padding-right: 4px;
 }
 .wish-list::-webkit-scrollbar { width: 2px; }
 .wish-list::-webkit-scrollbar-thumb { background: var(--gold-dk); }
-
 .w-item {
   background: var(--white); border: 1px solid var(--border);
   padding: clamp(0.9rem,2.5vw,1.2rem) clamp(1rem,3vw,1.5rem);
@@ -997,7 +922,6 @@ img { max-width: 100%; display: block; }
 .w-nm { font-size: var(--sz-sm); color: var(--gold-dk); font-weight: 400; margin-bottom: 0.4rem; }
 .w-mg { font-family: 'Cormorant Garamond', serif; font-size: clamp(0.95rem,2.5vw,1rem); font-style: italic; color: var(--text-muted); line-height: 1.7; }
 .w-st { font-size: var(--sz-xs); letter-spacing: 0.2em; color: var(--sage); margin-top: 0.5rem; }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    CLOSING
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1036,7 +960,6 @@ img { max-width: 100%; display: block; }
 .cl-family strong { color: var(--warm-brown); font-style: normal; font-weight: 500; }
 .cl-tag { margin-top: 1.5rem; font-size: var(--sz-xs); letter-spacing: 0.35em; color: var(--gold-dk); }
 .cl-cred { margin-top: clamp(3rem,7vw,5rem); font-size: 0.55rem; letter-spacing: 0.2em; color: rgba(58,46,36,0.3); }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    NAV DOTS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1046,7 +969,6 @@ img { max-width: 100%; display: block; }
   display: flex; flex-direction: column; gap: 0.55rem;
 }
 @media (max-width: 600px) { #nav-d { display: none; } }
-
 .nd {
   width: 7px; height: 7px; border-radius: 50%;
   background: rgba(176,139,74,0.2);
@@ -1054,7 +976,6 @@ img { max-width: 100%; display: block; }
   cursor: pointer; transition: all 0.4s;
 }
 .nd.on { background: var(--gold); transform: scale(1.5); }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    MUSIC BUTTON
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1074,7 +995,6 @@ img { max-width: 100%; display: block; }
   0%,100% { transform: scale(1); opacity: 0.5; }
   50%      { transform: scale(1.3); opacity: 0; }
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    RESPONSIVE ADJUSTMENTS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1200,7 +1120,6 @@ img { max-width: 100%; display: block; }
 .sec-orn::after  { background: linear-gradient(90deg, var(--gold-dk), transparent); }
 ::-webkit-scrollbar-track { background: #fff8f0; }
 ::-webkit-scrollbar-thumb { background: var(--gold-dk); }
-
 /* KADO DIGITAL */
 #kado { background: linear-gradient(180deg, #fff8f0 0%, #fef3e2 100%); padding: var(--section-py) var(--pad); position: relative; }
 #kado::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg,transparent,var(--gold-dk),transparent); }
@@ -1228,28 +1147,119 @@ img { max-width: 100%; display: block; }
 .btn-copy-rek:hover { background: var(--sage-lt); transform: translateY(-2px); }
 .btn-copy-rek.copied { background: var(--gold-dk); }
 .kado-note { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(0.88rem,2.3vw,1rem); color: rgba(0,0,0,0.55); margin-top: 1rem; line-height: 1.8; }
+
+/* FORCE BLACK TEXT - SEMUA TEKS HITAM JELAS */
+body, p, div, span, h1, h2, h3, h4, h5, h6,
+.sec-ttl, .sec-lbl, .gr-basmallah, .gr-salam, .gr-txt,
+.cp-name, .cp-full, .cp-par, .cp-role,
+.hist-ttl, .hist-detail, .ev-name, .ev-type, .ev-row-val, .ev-row-lbl,
+.cd-num, .cd-lbl, .cd-label,
+.cl-names, .cl-msg, .cl-family, .cl-tag,
+.cvr-name, .cvr-guest, .cvr-to, .cvr-date, .cvr-event,
+.w-nm, .w-mg, .q-txt, .q-src,
+.kado-title, .kado-sub, .kado-norek, .kado-atasnama, .kado-note,
+.btn-copy, .btn-maps, .btn-send, .btn-open,
+.w-item, .wish-wrap {
+  color: #111111 !important;
+}
+
+/* Khusus yang perlu warna berbeda */
+.sec-lbl { color: #2e7d32 !important; }
+.gr-basmallah { color: #a85f00 !important; }
+.cvr-event, .cvr-to { color: #a85f00 !important; }
+.cp-role, .ev-type, .ev-row-lbl { color: #2e7d32 !important; }
+.hist-tag, .w-st { color: #2e7d32 !important; }
+.w-nm { color: #2e7d32 !important; }
+.cd-lbl { color: #555555 !important; }
+
+/* Font lebih besar buat lansia */
+body { font-size: 16px !important; line-height: 1.9 !important; }
+.sec-ttl { font-size: clamp(1.8rem, 5vw, 2.8rem) !important; }
+.cp-name { font-size: clamp(2.2rem, 6vw, 3rem) !important; }
+.cp-par { font-size: clamp(0.9rem, 2.5vw, 1rem) !important; }
+.hist-ttl { font-size: clamp(1.3rem, 3.5vw, 1.7rem) !important; }
+.hist-detail { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; }
+.ev-row-val { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; color: #111111 !important; }
+.ev-row-lbl { font-size: clamp(0.75rem, 2vw, 0.85rem) !important; }
+.ev-name { font-size: clamp(1.6rem, 4.5vw, 2.2rem) !important; }
+.cd-num { font-size: clamp(2.2rem, 7vw, 3.5rem) !important; }
+.gr-txt { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; }
+.gr-salam { font-size: clamp(1.1rem, 3vw, 1.4rem) !important; }
+.cl-msg { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; }
+.cl-family { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; }
+.cl-names { font-size: clamp(3rem, 9vw, 5.5rem) !important; }
+.cvr-name { font-size: clamp(3rem, 10vw, 5.5rem) !important; }
+.cvr-guest { font-size: clamp(1.1rem, 3vw, 1.4rem) !important; }
+.cvr-date { font-size: clamp(0.8rem, 2.2vw, 1rem) !important; }
+.btn-open { font-size: clamp(0.8rem, 2.2vw, 1rem) !important; letter-spacing: 0.2em !important; }
+.kado-title { font-size: clamp(1.6rem, 4vw, 2.2rem) !important; }
+.kado-norek { font-size: clamp(1.5rem, 4vw, 2rem) !important; }
+.kado-atasnama { font-size: clamp(1rem, 2.5vw, 1.2rem) !important; }
+.w-mg { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; }
+.w-nm { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; }
+
+/* FORCE BLACK TEXT - SEMUA TEKS HITAM JELAS */
+body, p, div, span, h1, h2, h3, h4, h5, h6,
+.sec-ttl, .sec-lbl, .gr-basmallah, .gr-salam, .gr-txt,
+.cp-name, .cp-full, .cp-par, .cp-role,
+.hist-ttl, .hist-detail, .ev-name, .ev-type, .ev-row-val, .ev-row-lbl,
+.cd-num, .cd-lbl, .cd-label,
+.cl-names, .cl-msg, .cl-family, .cl-tag,
+.cvr-name, .cvr-guest, .cvr-to, .cvr-date, .cvr-event,
+.w-nm, .w-mg, .q-txt, .q-src,
+.kado-title, .kado-sub, .kado-norek, .kado-atasnama, .kado-note,
+.btn-copy, .btn-maps, .btn-send, .btn-open,
+.w-item, .wish-wrap {
+  color: #111111 !important;
+}
+.sec-lbl { color: #2e7d32 !important; }
+.gr-basmallah { color: #a85f00 !important; }
+.cvr-event, .cvr-to { color: #a85f00 !important; }
+.cp-role, .ev-type, .ev-row-lbl { color: #2e7d32 !important; }
+.hist-tag, .w-st { color: #2e7d32 !important; }
+.w-nm { color: #2e7d32 !important; }
+.cd-lbl { color: #555555 !important; }
+body { font-size: 16px !important; line-height: 1.9 !important; }
+.sec-ttl { font-size: clamp(1.8rem, 5vw, 2.8rem) !important; }
+.cp-name { font-size: clamp(2.2rem, 6vw, 3rem) !important; }
+.cp-par { font-size: clamp(0.9rem, 2.5vw, 1rem) !important; }
+.hist-ttl { font-size: clamp(1.3rem, 3.5vw, 1.7rem) !important; }
+.hist-detail { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; }
+.ev-row-val { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; color: #111111 !important; }
+.ev-row-lbl { font-size: clamp(0.75rem, 2vw, 0.85rem) !important; }
+.ev-name { font-size: clamp(1.6rem, 4.5vw, 2.2rem) !important; }
+.cd-num { font-size: clamp(2.2rem, 7vw, 3.5rem) !important; }
+.gr-txt { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; }
+.gr-salam { font-size: clamp(1.1rem, 3vw, 1.4rem) !important; }
+.cl-msg { font-size: clamp(1rem, 2.8vw, 1.2rem) !important; }
+.cl-family { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; }
+.cl-names { font-size: clamp(3rem, 9vw, 5.5rem) !important; }
+.cvr-name { font-size: clamp(3rem, 10vw, 5.5rem) !important; }
+.cvr-guest { font-size: clamp(1.1rem, 3vw, 1.4rem) !important; }
+.cvr-date { font-size: clamp(0.8rem, 2.2vw, 1rem) !important; }
+.btn-open { font-size: clamp(0.8rem, 2.2vw, 1rem) !important; letter-spacing: 0.2em !important; }
+.kado-title { font-size: clamp(1.6rem, 4vw, 2.2rem) !important; }
+.kado-norek { font-size: clamp(1.5rem, 4vw, 2rem) !important; }
+.kado-atasnama { font-size: clamp(1rem, 2.5vw, 1.2rem) !important; }
+.w-mg { font-size: clamp(1rem, 2.5vw, 1.1rem) !important; }
+.w-nm { font-size: clamp(0.95rem, 2.5vw, 1.1rem) !important; }
 </style>
 </head>
 <script src="qrious.min.js"></script>
 <body>
-
 <!-- Progress bar -->
 <div id="prog"></div>
-
 <!-- Particle canvas -->
 <canvas id="cvs"></canvas>
-
 <!-- Audio - Degung Sunda Instrumental -->
 <audio id="aud" loop>
   <source src="DEGUNG SUNDA INSTRUMENTAL - SABILULUNGAN.mp3" type="audio/mpeg">
 </audio>
-
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â• COVER â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <div id="cover">
   <div class="cvr-frame"></div>
   <div class="cco tl"></div><div class="cco tr"></div>
   <div class="cco bl"></div><div class="cco br"></div>
-
   <!-- Javanese ukiran SVG corners -->
   <div class="ukiran-corner tl">
     <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1283,7 +1293,6 @@ img { max-width: 100%; display: block; }
       <circle cx="22" cy="22" r="1.5" fill="rgba(212,168,48,0.4)"/>
     </svg>
   </div>
-
   <div class="cvr-body">
     <div class="cvr-to">Kepada Yth.</div>
     <div class="cvr-guest" id="cvr-guest">Tamu Undangan</div>
@@ -1299,10 +1308,8 @@ img { max-width: 100%; display: block; }
     <button class="btn-open" onclick="openInv()">âœ¦ &nbsp;Buka Undangan&nbsp; âœ¦</button>
   </div>
 </div>
-
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â• MAIN â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <div id="main">
-
   <!-- HERO -->
   <section id="hero">
     <div class="hero-bg" id="hbg"></div>
@@ -1320,7 +1327,6 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </section>
-
   <!-- GREETING / PEMBUKA -->
   <div id="greeting" data-sec="1">
     <div class="gr-box rv">
@@ -1341,7 +1347,6 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </div>
-
   <!-- QUOTE -->
   <div id="quote" data-sec="2">
     <div class="q-box rv">
@@ -1355,7 +1360,6 @@ img { max-width: 100%; display: block; }
       <div class="q-src">QS. Ar-Rum : 21</div>
     </div>
   </div>
-
   <!-- COUPLE -->
   <section class="sec" id="couple" data-sec="3">
     <div class="rv">
@@ -1363,9 +1367,8 @@ img { max-width: 100%; display: block; }
       <div class="sec-ttl">Dua Hati, Satu Tujuan</div>
       <div class="sec-orn"><div class="dmnd"></div></div>
     </div>
-
     <div class="couple-grid">
-      <!-- GROOM â€” Chandra (Pihak Pengundang â€” tampil pertama) -->
+      <!-- GROOM ”” Chandra (Pihak Pengundang ”” tampil pertama) -->
       <div class="couple-card rv from-left d1" id="card-chandra">
         <div class="card-badge">Pihak Pengundang</div>
         <div class="photo-wrap">
@@ -1387,8 +1390,7 @@ img { max-width: 100%; display: block; }
           &amp; <strong>Ibu Datih Purwati</strong>
         </div>
       </div>
-
-      <!-- BRIDE â€” Najla -->
+      <!-- BRIDE ”” Najla -->
       <div class="couple-card rv from-right d1" id="card-najla">
         <div class="photo-wrap">
           <div class="pc tl"></div><div class="pc tr"></div>
@@ -1410,11 +1412,9 @@ img { max-width: 100%; display: block; }
         </div>
       </div>
     </div>
-
     <div class="couple-amp rv d3">&</div>
   </section>
-
-  <!-- HISTORY â€” Akad & Resepsi Sebelumnya -->
+  <!-- HISTORY ”” Akad & Resepsi Sebelumnya -->
   <div id="history" data-sec="4">
     <div class="hist-box">
       <div class="rv">
@@ -1436,7 +1436,6 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </div>
-
   <!-- COUNTDOWN -->
   <div id="countdown" data-sec="5">
     <div class="rv">
@@ -1471,7 +1470,6 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </div>
-
   <!-- EVENT -->
   <div id="event" data-sec="6">
     <div class="ev-box">
@@ -1497,7 +1495,7 @@ img { max-width: 100%; display: block; }
             <div class="ev-row-ico">ðŸ•</div>
             <div>
               <div class="ev-row-lbl">Waktu</div>
-              <div class="ev-row-val">Pukul 10.00 WIB â€” Selesai</div>
+              <div class="ev-row-val">Pukul 10.00 WIB ”” Selesai</div>
             </div>
           </div>
           <div class="ev-row">
@@ -1526,7 +1524,6 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </div>
-
   <!-- GALLERY -->
   <section class="sec" id="gallery" data-sec="7">
     <div class="rv">
@@ -1543,7 +1540,7 @@ img { max-width: 100%; display: block; }
       <div class="gal-quote">"Keluarga adalah mahkota terindah dalam setiap perayaan."</div>
     </div>
     <div class="gal-grid">
-      <!-- Foto keluarga besar â€” bintang utama galeri (full width) -->
+      <!-- Foto keluarga besar ”” bintang utama galeri (full width) -->
       <div class="gi rv d1 gi-featured" onclick="openLb(0)">
         <img loading="lazy" src="foto-keluarga.jpg"
           style="object-fit: cover; object-position: center 30%;"
@@ -1574,9 +1571,7 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </section>
-
   <!-- WISHES -->
-
   <!-- KADO DIGITAL -->
   <div id="kado" data-sec="8k">
     <div class="kado-wrap">
@@ -1589,12 +1584,10 @@ img { max-width: 100%; display: block; }
         <span class="kado-gift-icon">🎁</span>
         <div class="kado-title">Kado Digital</div>
         <div class="kado-sub">Doa dan perhatian Anda adalah hadiah terindah bagi kami. Namun bila berkenan, Anda dapat mengirimkan hadiah melalui transfer berikut:</div>
-
         <div class="kado-qr-wrap">
           <canvas id="kado-qr-canvas"></canvas>
           <div class="kado-qr-label">✦ Scan QR · Transfer ✦</div>
         </div>
-
         <div class="kado-rekening-box">
           <div class="kado-bank-row">
             <div class="kado-bank-logo">🏦</div>
@@ -1604,7 +1597,6 @@ img { max-width: 100%; display: block; }
           <div class="kado-atasnama">a.n. <strong>Abdul Rohman</strong></div>
           <button class="btn-copy-rek" id="btn-copy-rek" onclick="copyRek()">📋 &nbsp;Salin Nomor Rekening</button>
         </div>
-
         <div class="kado-note">
           "Terima kasih atas doa dan kasih sayang yang telah diberikan.<br>
           Semoga Allah membalas kebaikan Bapak/Ibu/Saudara/i dengan berlipat ganda."
@@ -1612,7 +1604,6 @@ img { max-width: 100%; display: block; }
       </div>
     </div>
   </div>
-
   <div id="wishes" data-sec="8">
     <div class="wish-wrap">
       <div class="rv">
@@ -1638,13 +1629,12 @@ img { max-width: 100%; display: block; }
             <option value="5+">5+ Orang</option>
           </select>
         </div>
-        <textarea class="wt" id="w-msg" placeholder="Ucapan &amp; doa restu untuk kedua mempelaiâ€¦"></textarea>
+        <textarea class="wt" id="w-msg" placeholder="Ucapan &amp; doa restu untuk kedua mempelai”¦"></textarea>
         <button type="submit" class="btn-send">âœ¦ &nbsp;Kirim Ucapan&nbsp; âœ¦</button>
       </form>
       <div class="wish-list rv d2" id="wish-list"></div>
     </div>
   </div>
-
   <!-- CLOSING -->
   <div id="closing" data-sec="9">
     <div class="cl-inner rv">
@@ -1663,21 +1653,18 @@ img { max-width: 100%; display: block; }
         <strong>Keluarga Besar Bapak Serma (Purn) Abdul Rohman &amp; Ibu Datih Purwati</strong>
       </div>
       <div class="cl-tag">#ChandraNajla2026</div>
-      <div class="cl-cred">Made with â™¥ â€” Resepsi Ngunduh Mantu Chandra &amp; Najla</div>
+      <div class="cl-cred">Made with â™¥ ”” Resepsi Ngunduh Mantu Chandra &amp; Najla</div>
     </div>
   </div>
-
 </div><!-- /#main -->
-
 <!-- Lightbox -->
 <div id="lb">
   <button class="lb-x" onclick="closeLb()">Ã—</button>
-  <button class="lb-btn" id="lb-prev" onclick="shiftLb(-1)">â€¹</button>
+  <button class="lb-btn" id="lb-prev" onclick="shiftLb(-1)">”¹</button>
   <img id="lb-img" src="" alt="">
-  <button class="lb-btn" id="lb-next" onclick="shiftLb(1)">â€º</button>
+  <button class="lb-btn" id="lb-next" onclick="shiftLb(1)">”º</button>
   <div class="lb-ctr" id="lb-ctr"></div>
 </div>
-
 <!-- Nav dots -->
 <div id="nav-d">
   <div class="nd on"   data-to="hero"      title="Beranda"></div>
@@ -1691,13 +1678,11 @@ img { max-width: 100%; display: block; }
   <div class="nd"      data-to="kado"      title="Kado Digital"></div>
   <div class="nd"      data-to="closing"   title="Penutup"></div>
 </div>
-
 <!-- Music button -->
 <button id="mb" onclick="toggleMusic()" title="Musik">
   <div class="mp1"></div><div class="mp2"></div>
   <span id="mic">â™ª</span>
 </button>
-
 <script>
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    GUEST NAME
@@ -1707,7 +1692,6 @@ img { max-width: 100%; display: block; }
   const name = p.get('to') || 'Tamu Undangan';
   document.getElementById('cvr-guest').textContent = name;
 })();
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    OPEN INVITATION
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1723,7 +1707,6 @@ function openInv() {
     if (a.querySelector('source')) a.play().catch(() => {});
   }, 920);
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    PARTICLES (soft gold sparkles)
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1773,7 +1756,6 @@ function startParticles() {
   }
   draw();
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    FALLING PETALS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1799,7 +1781,6 @@ function spawnPetals() {
     document.body.appendChild(p);
   }
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    HERO LETTER ANIMATION
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1818,9 +1799,8 @@ function animateHeroLetters() {
   animStr(document.getElementById('ht-amp'),     '&',       0.8);
   animStr(document.getElementById('ht-najla'),   'Najla',   1.0);
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   COUNTDOWN TIMER â€” target: 9 Jan 2027, 10:00 WIB (UTC+7)
+   COUNTDOWN TIMER ”” target: 9 Jan 2027, 10:00 WIB (UTC+7)
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 (function countdown() {
   // 2027-01-09T10:00:00+07:00 â†’ UTC: 2027-01-09T03:00:00Z
@@ -1829,9 +1809,7 @@ function animateHeroLetters() {
   const hEl = document.getElementById('cd-h');
   const mEl = document.getElementById('cd-m');
   const sEl = document.getElementById('cd-s');
-
   function pad(n) { return String(n).padStart(2, '0'); }
-
   function tick() {
     const now = Date.now();
     const diff = target - now;
@@ -1852,7 +1830,6 @@ function animateHeroLetters() {
   tick();
   setInterval(tick, 1000);
 })();
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    COPY ADDRESS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1881,13 +1858,11 @@ function copyAddress() {
     }, 2500);
   });
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SCROLL EFFECTS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 const SECS = ['hero','greeting','quote','couple','history','countdown','event','gallery','kado','wishes','closing'];
 const dots = document.querySelectorAll('.nd');
-
 window.addEventListener('scroll', () => {
   const pct = scrollY / (document.body.scrollHeight - innerHeight) * 100;
   document.getElementById('prog').style.width = pct + '%';
@@ -1903,14 +1878,12 @@ window.addEventListener('scroll', () => {
     }
   });
 }, { passive: true });
-
 dots.forEach(d => {
   d.addEventListener('click', () => {
     const target = document.getElementById(d.dataset.to);
     if (target) target.scrollIntoView({ behavior: 'smooth' });
   });
 });
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SCROLL REVEAL
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1918,7 +1891,6 @@ const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
 }, { threshold: 0.08 });
 document.querySelectorAll('.rv').forEach(el => obs.observe(el));
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    3D TILT ON COUPLE CARDS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1941,7 +1913,6 @@ if (window.matchMedia('(hover: hover)').matches) {
     });
   });
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    LIGHTBOX
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -1956,7 +1927,6 @@ const IMGS = [
 let curLb = 0;
 const lbImg = document.getElementById('lb-img');
 lbImg.style.transition = 'opacity 0.18s';
-
 function openLb(i) {
   curLb = i;
   lbImg.src = IMGS[i];
@@ -1992,7 +1962,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft')  shiftLb(-1);
   if (e.key === 'ArrowRight') shiftLb(1);
 });
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    WISH FORM
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -2010,7 +1979,6 @@ function renderWishes() {
     </div>`).join('');
 }
 renderWishes();
-
 function submitWish(e) {
   e.preventDefault();
   const name = document.getElementById('w-name').value.trim();
@@ -2025,7 +1993,6 @@ function submitWish(e) {
     if (el) el.value = '';
   });
 }
-
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    MUSIC
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
@@ -2049,7 +2016,6 @@ function toggleMusic() {
     level: 'H'
   });
 })();
-
 function copyRek() {
   const norek = '127201005579507';
   const btn = document.getElementById('btn-copy-rek');
@@ -2071,4 +2037,3 @@ function showCopied(btn) {
 </script>
 </body>
 </html>
-
