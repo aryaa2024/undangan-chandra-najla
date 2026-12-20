@@ -186,18 +186,109 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.5em; color: var(--teks-redup); margin-top: 0.8rem;
 }
 
+/* Scroll hint */
+.scroll-hint {
+  display: inline-flex; flex-direction: column; align-items: center; gap: 0.55rem;
+  margin-top: 1.8rem; text-decoration: none; color: var(--teks-redup);
+  opacity: 0.85;
+}
+.scroll-hint-text {
+  font-family: var(--sans); font-size: 0.55rem; letter-spacing: 0.4em;
+  text-transform: uppercase; color: var(--hijau-md); font-weight: 600;
+}
+.scroll-hint-mouse {
+  width: 22px; height: 34px; border: 1.5px solid rgba(27,94,32,0.45);
+  border-radius: 12px; position: relative; background: rgba(255,255,255,0.5);
+}
+.scroll-hint-wheel {
+  position: absolute; left: 50%; top: 6px; width: 3px; height: 6px;
+  margin-left: -1.5px; background: var(--emas); border-radius: 2px;
+  animation: scrollWheel 1.8s ease-in-out infinite;
+}
+@keyframes scrollWheel {
+  0% { opacity: 1; transform: translateY(0); }
+  70% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 0; transform: translateY(12px); }
+}
+
 /* ===========================
-   FULL-BLEED PHOTO BANNER
+   FULL-BLEED PHOTO BANNER (PARALLAX)
 =========================== */
 #foto-banner {
-  width: 100%; min-height: 280px; max-height: 400px;
+  width: 100%;
+  height: clamp(340px, 62vw, 560px);
   overflow: hidden; position: relative;
+  background: #dfeee0;
 }
-#foto-banner img {
+#foto-banner .banner-parallax {
+  position: absolute;
+  top: -15%; left: 0; right: 0; bottom: -15%;
+  will-change: transform;
+  transform: translate3d(0,0,0);
+}
+#foto-banner .banner-parallax img {
   width: 100%; height: 100%;
-  object-fit: cover; object-position: center 20%;
+  object-fit: cover; object-position: center 22%;
   display: block;
+  filter: saturate(0.96) contrast(1.02);
 }
+#foto-banner .banner-overlay {
+  position: absolute; inset: 0; z-index: 2;
+  background:
+    linear-gradient(to bottom,
+      rgba(240,247,240,0.18) 0%,
+      rgba(0,0,0,0.0) 22%,
+      rgba(0,0,0,0.0) 50%,
+      rgba(27,57,28,0.52) 100%);
+  pointer-events: none;
+}
+#foto-banner .banner-caption {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
+  padding: 2.8rem 1.5rem 1.6rem;
+  text-align: center; color: #fff;
+}
+.banner-caption .bc-script {
+  font-family: var(--script);
+  font-size: clamp(2.1rem, 7.5vw, 3.4rem);
+  line-height: 1.1;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.35);
+  margin-bottom: 0.25rem;
+}
+.banner-caption .bc-sub {
+  font-family: var(--sans);
+  font-size: 0.6rem;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.92);
+  text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+/* soft vignette edges */
+#foto-banner::before, #foto-banner::after {
+  content: ''; position: absolute; left: 0; right: 0; height: 40px; z-index: 3; pointer-events: none;
+}
+#foto-banner::before { top: 0; background: linear-gradient(to bottom, rgba(255,255,255,0.55), transparent); }
+#foto-banner::after { bottom: 0; background: linear-gradient(to top, rgba(240,247,240,0.35), transparent); }
+
+/* Floating petals on banner */
+.petal {
+  position: absolute; z-index: 4; pointer-events: none;
+  color: rgba(255,255,255,0.75); font-size: 14px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  animation: petalFall linear infinite;
+  top: -10%;
+}
+@keyframes petalFall {
+  0%   { transform: translate3d(0,-10px,0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 0.85; }
+  90%  { opacity: 0.55; }
+  100% { transform: translate3d(40px,520px,0) rotate(220deg); opacity: 0; }
+}
+.petal:nth-child(1){ left:8%;  animation-duration:9s;  animation-delay:0s;   font-size:12px;}
+.petal:nth-child(2){ left:22%; animation-duration:11s; animation-delay:2s;   font-size:16px;}
+.petal:nth-child(3){ left:38%; animation-duration:10s; animation-delay:4s;   font-size:11px;}
+.petal:nth-child(4){ left:58%; animation-duration:12s; animation-delay:1s;   font-size:15px;}
+.petal:nth-child(5){ left:74%; animation-duration:9.5s;animation-delay:3.5s; font-size:13px;}
+.petal:nth-child(6){ left:88%; animation-duration:11.5s;animation-delay:5s;  font-size:10px;}
 
 /* ===========================
    SAVE THE DATE
@@ -687,18 +778,36 @@ img { max-width: 100%; display: block; }
   <div class="hero-monogram rv d1">N <span class="hero-amp-m">&amp;</span> C</div>
   <div class="hero-ornament"></div>
   <div class="hero-tanggal rv d2">09 &nbsp;&#183;&nbsp; 01 &nbsp;&#183;&nbsp; 2027</div>
+  <a class="scroll-hint rv d3" href="#foto-banner" aria-label="Scroll ke bawah">
+    <span class="scroll-hint-text">Scroll</span>
+    <span class="scroll-hint-mouse"><span class="scroll-hint-wheel"></span></span>
+  </a>
 </section>
 
-<!-- FULL-BLEED PHOTO -->
+<!-- FULL-BLEED PHOTO (PARALLAX) -->
 <div id="foto-banner">
-  <img src="https://digitainvite.id/wp-content/uploads/2026/09/uw20260918325_2128eea8ddd1830d2e0f205b8d9d68f5-ydO8yD-scaled.webp"
-       onerror="this.src='foto-keluarga.jpg'"
-       alt="Chandra &amp; Najla" loading="lazy">
+  <div class="banner-parallax" id="banner-parallax">
+    <img src="https://digitainvite.id/wp-content/uploads/2026/09/uw20260918325_2128eea8ddd1830d2e0f205b8d9d68f5-ydO8yD-scaled.webp"
+         onerror="this.src='foto-keluarga.jpg'"
+         alt="Chandra &amp; Najla" loading="eager" decoding="async">
+  </div>
+  <div class="banner-overlay"></div>
+  <div class="banner-caption">
+    <div class="bc-script">Najla &amp; Chandra</div>
+    <div class="bc-sub">A Love Story Begins</div>
+  </div>
+  <span class="petal">&#10047;</span>
+  <span class="petal">&#10047;</span>
+  <span class="petal">&#10044;</span>
+  <span class="petal">&#10047;</span>
+  <span class="petal">&#10044;</span>
+  <span class="petal">&#10047;</span>
 </div>
 
 <!-- SAVE THE DATE -->
 <section id="save-date">
   <div class="sd-script rv">Save The Date</div>
+  <div class="sd-menuju rv d1" style="font-family:var(--sans);font-size:0.58rem;letter-spacing:0.42em;text-transform:uppercase;color:rgba(255,255,255,0.72);margin:-0.8rem 0 1.4rem;">Menuju Hari Bahagia</div>
   <div class="cd-grid rv d1" id="cd-grid">
     <div class="cd-unit"><span class="cd-num" id="cd-d">00</span><div class="cd-lbl">Hari</div></div>
     <div class="cd-unit"><span class="cd-num" id="cd-h">00</span><div class="cd-lbl">Jam</div></div>
@@ -1003,6 +1112,8 @@ function bukaUndangan() {
     main.style.display = '';
     // Aktifkan scroll reveal setelah main terlihat
     document.querySelectorAll('.rv').forEach(function(el){ obsRV.observe(el); });
+    // Hitung posisi parallax banner awal
+    if(typeof onScroll === 'function'){ onScroll(); }
     // Putar musik
     var a = document.getElementById('aud');
     a.play().catch(function(){});
@@ -1086,12 +1197,31 @@ var obsRV = new IntersectionObserver(function(entries){
 }, { threshold: 0.08 });
 
 /* ============================
-   PROGRESS BAR
+   PROGRESS BAR + BANNER PARALLAX
 ============================ */
-window.addEventListener('scroll', function(){
+var banner = document.getElementById('foto-banner');
+var bannerImg = document.getElementById('banner-parallax');
+var ticking = false;
+function onScroll(){
   var pct = scrollY / (document.body.scrollHeight - innerHeight) * 100;
   document.getElementById('prog').style.width = pct + '%';
+  if(banner && bannerImg){
+    var r = banner.getBoundingClientRect();
+    var vh = window.innerHeight || 1;
+    // progress -1..1 while banner is around viewport
+    var p = (r.top + r.height * 0.5 - vh * 0.5) / vh;
+    p = Math.max(-1, Math.min(1, p));
+    // bergerak ikut arah scroll (turun saat scroll ke bawah) - parallax halus
+    var y = -p * 70;
+    bannerImg.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
+  }
+  ticking = false;
+}
+window.addEventListener('scroll', function(){
+  if(!ticking){ requestAnimationFrame(onScroll); ticking = true; }
 }, { passive: true });
+window.addEventListener('resize', onScroll, { passive: true });
+window.addEventListener('load', onScroll);
 
 /* ============================
    LIGHTBOX
